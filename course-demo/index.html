@@ -1,0 +1,1336 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="机器人传感器及应用智慧课程与数字教材编辑器 Demo"
+    />
+    <title>机器人传感器及应用 · 课材一体化平台 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand" aria-label="泛雅">
+          <div class="brand-mark">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <strong>泛雅</strong>
+        </div>
+
+        <nav class="nav-list" aria-label="主导航">
+          <button class="nav-item active" data-view="workspace" type="button">
+            <i data-lucide="home"></i>
+            <span>首页</span>
+          </button>
+          <button class="nav-item" data-view="tasks" type="button">
+            <i data-lucide="clipboard-list"></i>
+            <span>教学任务</span>
+          </button>
+          <button class="nav-item" data-view="activities" type="button">
+            <i data-lucide="graduation-cap"></i>
+            <span>教学活动</span>
+          </button>
+          <button class="nav-item" data-view="resources" type="button">
+            <i data-lucide="library-big"></i>
+            <span>资源中心</span>
+          </button>
+          <button class="nav-item" data-view="textbook" type="button">
+            <i data-lucide="book-open-text"></i>
+            <span>教材中心</span>
+          </button>
+          <button class="nav-item" data-view="ai" type="button">
+            <i data-lucide="brain-circuit"></i>
+            <span>AI助教</span>
+          </button>
+          <button class="nav-item" data-view="analytics" type="button">
+            <i data-lucide="chart-no-axes-combined"></i>
+            <span>学情统计</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="nav-item" data-view="settings" type="button">
+            <i data-lucide="settings"></i>
+            <span>课程管理</span>
+          </button>
+          <div class="avatar" aria-label="用户头像">王</div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="course-title">
+            <h1>机器人传感器及应用</h1>
+            <button class="breadcrumb" type="button">
+              课程门户
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+          <div class="top-actions">
+            <button class="ghost-button" type="button">
+              <i data-lucide="rotate-ccw"></i>
+              回到旧版
+            </button>
+            <button class="icon-button" type="button" aria-label="消息">
+              <i data-lucide="bell"></i>
+              <span class="notification-dot"></span>
+            </button>
+          </div>
+        </header>
+
+        <section class="view active home-view" id="view-workspace" data-view-panel="workspace">
+          <section class="home-apps-panel">
+            <div class="home-apps-heading">
+              <div class="home-section-title">
+                <span class="section-spark"><i data-lucide="sparkles"></i></span>
+                <h2>常用应用</h2>
+              </div>
+              <button class="ai-resource-entry" type="button">
+                <span><i data-lucide="sparkles"></i></span>
+                <strong>智雅AI资源库</strong>
+                <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+
+            <div class="home-app-grid">
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon ppt"><i data-lucide="presentation"></i></span>
+                <span><strong>课件</strong><small>管理课程课件，支持课堂...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon discuss"><i data-lucide="messages-square"></i></span>
+                <span><strong>讨论</strong><small>围绕课程话题交流，分享...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon notice"><i data-lucide="megaphone"></i></span>
+                <span><strong>通知</strong><small>发布课程通知，传达教学...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon homework"><i data-lucide="notebook-pen"></i></span>
+                <span><strong>作业</strong><small>布置与批阅作业，了解学...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon exam"><i data-lucide="badge-check"></i></span>
+                <span><strong>考试</strong><small>组织课程考试，检验学生...</small></span>
+              </button>
+              <button class="home-app-card ai-card" type="button">
+                <span class="home-app-icon ai"><i data-lucide="wand-sparkles"></i></span>
+                <span><strong>AI实践</strong><small>一键发布实践任务，AI精...</small></span>
+                <em>AI</em>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon plan"><i data-lucide="book-copy"></i></span>
+                <span><strong>教案</strong><small>编写教学方案，梳理教学...</small></span>
+              </button>
+              <button class="home-app-card" data-go-view="textbook" type="button">
+                <span class="home-app-icon chapter"><i data-lucide="git-branch"></i></span>
+                <span><strong>章节</strong><small>按章节组织课程内容，构...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon bank"><i data-lucide="database"></i></span>
+                <span><strong>题库</strong><small>管理课程试题，为作业与...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon download"><i data-lucide="download"></i></span>
+                <span><strong>下载中心</strong><small>下载所需资料，便捷获取...</small></span>
+              </button>
+              <button class="home-app-card" type="button">
+                <span class="home-app-icon knowledge"><i data-lucide="library-big"></i></span>
+                <span><strong>AI知识库</strong><small>汇集课程知识资料，为AI...</small></span>
+              </button>
+              <button class="home-app-card ai-card" type="button">
+                <span class="home-app-icon classroom"><i data-lucide="blocks"></i></span>
+                <span><strong>AI课堂</strong><small>一键生成互动课堂，AI多...</small></span>
+                <em>AI</em>
+              </button>
+            </div>
+
+            <button class="add-common-app" type="button">
+              <i data-lucide="plus"></i>
+              添加常用
+            </button>
+
+            <div class="recent-apps">
+              <span><i data-lucide="clock-3"></i>最近使用</span>
+              <small>点击可加入常用</small>
+              <button type="button"><i data-lucide="git-branch"></i>章节</button>
+            </div>
+          </section>
+
+          <div class="home-bottom-grid">
+            <section class="panel home-teaching-panel">
+              <div class="home-panel-title">
+                <span class="section-spark"><i data-lucide="sparkles"></i></span>
+                <h3>智能教学工作台</h3>
+              </div>
+              <div class="teaching-reminder-row">
+                <span><i data-lucide="alarm-clock"></i>智能教学提醒 (0)</span>
+                <span class="next-class-tip"><i data-lucide="calendar-clock"></i>今日暂无课程，前往课表创建</span>
+                <button class="primary-button compact" type="button"><i data-lucide="plus"></i>新建</button>
+              </div>
+              <div class="teaching-empty-state">
+                <div class="calendar-illustration">
+                  <i data-lucide="calendar-check-2"></i>
+                </div>
+              </div>
+            </section>
+
+            <aside class="panel home-alert-panel">
+              <div class="home-panel-title alert">
+                <span class="section-spark"><i data-lucide="sparkles"></i></span>
+                <h3>AI学情警报分析</h3>
+              </div>
+              <div class="alert-stat-grid">
+                <div>
+                  <span>风险学生 <i data-lucide="info"></i></span>
+                  <strong>1,251<small>人</small></strong>
+                  <em class="up">较上周 +246 <i data-lucide="arrow-up-right"></i></em>
+                </div>
+                <div>
+                  <span>薄弱知识点 <i data-lucide="info"></i></span>
+                  <strong>0<small>个</small></strong>
+                  <em>较上周 0</em>
+                </div>
+                <div>
+                  <span>活跃学生数 <i data-lucide="info"></i></span>
+                  <strong>56<small>人</small></strong>
+                  <em class="down">较上周 -10 <i data-lucide="arrow-down-right"></i></em>
+                </div>
+                <div>
+                  <span>平均分 <i data-lucide="info"></i></span>
+                  <strong>4.71<small>分</small></strong>
+                  <em class="down">较上周 -27.87% <i data-lucide="arrow-down-right"></i></em>
+                </div>
+              </div>
+              <div class="alert-chart">
+                <span style="height: 18%"></span>
+                <span style="height: 34%"></span>
+                <span style="height: 26%"></span>
+                <span style="height: 58%"></span>
+                <span style="height: 42%"></span>
+                <span class="active" style="height: 74%"></span>
+                <span style="height: 49%"></span>
+                <span style="height: 62%"></span>
+                <span style="height: 38%"></span>
+                <span style="height: 54%"></span>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-legacy-workspace" hidden>
+          <div class="page-heading">
+            <div>
+              <h2>机器人传感器及应用课材一体化工作台</h2>
+              <p>教材章节直接生成传感器教学任务，实验与学习数据自动回流教材档案。</p>
+            </div>
+            <div class="heading-actions">
+              <button class="secondary-button" id="openTextbookPreview" type="button">
+                <i data-lucide="book-open"></i>
+                预览教材
+              </button>
+              <button class="primary-button" id="legacyOpenTaskDrawer" type="button">
+                <i data-lucide="sparkles"></i>
+                从教材生成任务
+              </button>
+            </div>
+          </div>
+
+          <section class="summary-band" aria-label="课程概览">
+            <div class="summary-item">
+              <span class="summary-icon blue">
+                <i data-lucide="panels-top-left"></i>
+              </span>
+              <div>
+                <span>教材章节</span>
+                <strong id="summaryChapters">12</strong>
+              </div>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-item">
+              <span class="summary-icon violet">
+                <i data-lucide="list-checks"></i>
+              </span>
+              <div>
+                <span>关联任务</span>
+                <strong id="summaryTasks">18</strong>
+              </div>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-item">
+              <span class="summary-icon cyan">
+                <i data-lucide="users"></i>
+              </span>
+              <div>
+                <span>覆盖学生</span>
+                <strong id="summaryStudents">126</strong>
+              </div>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-item">
+              <span class="summary-icon green">
+                <i data-lucide="trending-up"></i>
+              </span>
+              <div>
+                <span>任务完成率</span>
+                <strong id="summaryCompletion">78%</strong>
+              </div>
+            </div>
+          </section>
+
+          <div class="workspace-grid">
+            <section class="panel textbook-panel">
+              <div class="panel-heading">
+                <div>
+                  <h3>数字教材目录</h3>
+                  <p>机器人感知技术与任务设计</p>
+                </div>
+                <button class="small-icon-button" type="button" aria-label="换一本教材">
+                  <i data-lucide="chevrons-up-down"></i>
+                </button>
+              </div>
+
+              <div class="textbook-cover">
+                <div class="cover-mark">
+                  <i data-lucide="book-open-check"></i>
+                </div>
+                <div>
+                  <span>数字教材 · 第2版</span>
+                  <strong>机器人传感器及应用</strong>
+                  <small>主编：智能制造课程团队</small>
+                </div>
+                <span class="publish-badge">已出版</span>
+              </div>
+
+              <div class="chapter-list" id="chapterList" role="listbox"></div>
+
+              <button class="text-button" id="openTextbookCenter" type="button">
+                查看教材全貌
+                <i data-lucide="arrow-right"></i>
+              </button>
+            </section>
+
+            <section class="panel task-panel">
+              <div class="panel-heading task-panel-heading">
+                <div>
+                  <h3 id="selectedChapterTitle">1.2 位置传感器与位移检测</h3>
+                  <p>
+                    <span class="status-dot"></span>
+                    教材内容已映射到课程任务点
+                  </p>
+                </div>
+                <div class="segmented-control" aria-label="任务展示方式">
+                  <button class="active" type="button">流程</button>
+                  <button type="button">列表</button>
+                </div>
+              </div>
+
+              <div class="task-flow" id="taskFlow"></div>
+
+              <div class="task-panel-footer">
+                <div class="mapping-meta">
+                  <span>
+                    <i data-lucide="link-2"></i>
+                    已关联 4 个知识点
+                  </span>
+                  <span>
+                    <i data-lucide="file-check-2"></i>
+                    可生成 3 类任务
+                  </span>
+                </div>
+                <button class="primary-button compact" id="generateForSelected" type="button">
+                  <i data-lucide="wand-sparkles"></i>
+                  补齐教学任务
+                </button>
+              </div>
+            </section>
+
+            <aside class="panel insights-panel">
+              <div class="panel-heading">
+                <div>
+                  <h3>教材学习反馈</h3>
+                  <p id="insightSubtitle">1.2 位置传感器与位移检测</p>
+                </div>
+                <span class="live-badge">
+                  <span></span>
+                  实时
+                </span>
+              </div>
+
+              <div class="metric-spotlight">
+                <span>章节掌握度</span>
+                <strong id="masteryValue">72%</strong>
+                <div class="progress-track">
+                  <span id="masteryBar" style="width: 72%"></span>
+                </div>
+                <small id="masteryChange">较上节课 +6%</small>
+              </div>
+
+              <div class="metric-grid">
+                <div>
+                  <span>教材阅读</span>
+                  <strong id="readingValue">83%</strong>
+                </div>
+                <div>
+                  <span>任务完成</span>
+                  <strong id="completionValue">76%</strong>
+                </div>
+                <div>
+                  <span>参与讨论</span>
+                  <strong id="discussionValue">68%</strong>
+                </div>
+                <div>
+                  <span>AI实践</span>
+                  <strong id="practiceValue">64%</strong>
+                </div>
+              </div>
+
+              <div class="ai-insight">
+                <div class="ai-insight-title">
+                  <span class="ai-spark">
+                    <i data-lucide="sparkles"></i>
+                  </span>
+                  <strong>AI教学建议</strong>
+                </div>
+                <p id="aiInsightText">
+                  增量式编码器与绝对式编码器的输出信号容易混淆，建议补充波形辨别和安装场景任务。
+                </p>
+                <button class="text-button" id="applyAiSuggestion" type="button">
+                  采纳并生成任务
+                  <i data-lucide="arrow-up-right"></i>
+                </button>
+              </div>
+            </aside>
+          </div>
+
+          <div class="lower-grid">
+            <section class="panel resource-link-panel">
+              <div class="panel-heading">
+                <div>
+                  <h3>教材配套资源</h3>
+                  <p>资源跟随章节进入任务，不需要教师重复上传。</p>
+                </div>
+                <button class="text-button" data-go-view="resources" type="button">
+                  进入资源中心
+                  <i data-lucide="arrow-right"></i>
+                </button>
+              </div>
+              <div class="resource-rail" id="resourceRail"></div>
+            </section>
+
+            <section class="panel student-panel">
+              <div class="panel-heading">
+                <div>
+                  <h3>班级任务进度</h3>
+                  <p>2026级机器人传感器实验班</p>
+                </div>
+                <span class="class-count">126人</span>
+              </div>
+              <div class="progress-list">
+                <div class="progress-row">
+                  <div class="progress-row-head">
+                    <span>课前：位置传感器原理精读</span>
+                    <strong>103/126</strong>
+                  </div>
+                  <div class="progress-track"><span style="width: 82%"></span></div>
+                </div>
+                <div class="progress-row">
+                  <div class="progress-row-head">
+                    <span>课中：编码器波形与故障判断</span>
+                    <strong>94/126</strong>
+                  </div>
+                  <div class="progress-track purple"><span style="width: 75%"></span></div>
+                </div>
+                <div class="progress-row">
+                  <div class="progress-row-head">
+                    <span>课后：关节位置检测方案设计</span>
+                    <strong>82/126</strong>
+                  </div>
+                  <div class="progress-track cyan"><span style="width: 65%"></span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <section class="editor-shell" id="textbookEditorView" hidden>
+            <div class="editor-topbar">
+              <button class="editor-back-button" id="closeTextbookEditor" type="button">
+                <i data-lucide="arrow-left"></i>
+                返回教材中心
+              </button>
+              <div class="editor-document-title">
+                <strong>机器人传感器及应用</strong>
+                <span>
+                  <i data-lucide="save"></i>
+                  已自动保存
+                </span>
+              </div>
+              <div class="editor-top-actions">
+                <button class="icon-button" type="button" aria-label="撤销">
+                  <i data-lucide="undo-2"></i>
+                </button>
+                <button class="icon-button" type="button" aria-label="重做">
+                  <i data-lucide="redo-2"></i>
+                </button>
+                <button class="secondary-button compact" id="previewTextbookEditor" type="button">
+                  <i data-lucide="monitor-play"></i>
+                  预览
+                </button>
+                <button class="primary-button compact" id="publishTextbook" type="button">
+                  <i data-lucide="send"></i>
+                  发布教材
+                </button>
+              </div>
+            </div>
+
+            <div class="editor-toolbar" aria-label="教材编辑工具栏">
+              <button class="editor-tool strong" data-editor-command="paragraph" type="button">
+                正文
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <button class="editor-tool icon-only" data-editor-command="bold" type="button" aria-label="加粗">
+                <i data-lucide="bold"></i>
+              </button>
+              <button class="editor-tool icon-only" data-editor-command="italic" type="button" aria-label="斜体">
+                <i data-lucide="italic"></i>
+              </button>
+              <button class="editor-tool icon-only" data-editor-command="underline" type="button" aria-label="下划线">
+                <i data-lucide="underline"></i>
+              </button>
+              <span class="editor-toolbar-divider"></span>
+              <button class="editor-tool" data-editor-command="heading" type="button">
+                <i data-lucide="heading-2"></i>
+                标题
+              </button>
+              <button class="editor-tool" data-editor-command="image" type="button">
+                <i data-lucide="image-plus"></i>
+                图片
+              </button>
+              <button class="editor-tool" data-editor-command="video" type="button">
+                <i data-lucide="square-play"></i>
+                视频
+              </button>
+              <button class="editor-tool" data-editor-command="3d" type="button">
+                <i data-lucide="box"></i>
+                3D模型
+              </button>
+              <button class="editor-tool" data-editor-command="quiz" type="button">
+                <i data-lucide="circle-help"></i>
+                随堂测验
+              </button>
+              <button class="editor-tool" data-editor-command="hotspot" type="button">
+                <i data-lucide="scan-search"></i>
+                交互热区
+              </button>
+              <button class="editor-tool" data-editor-command="formula" type="button">
+                <i data-lucide="sigma"></i>
+                公式
+              </button>
+              <button class="editor-tool ai-tool" data-editor-command="ai" type="button">
+                <i data-lucide="sparkles"></i>
+                AI生成
+              </button>
+            </div>
+
+            <div class="editor-body">
+              <aside class="editor-outline">
+                <div class="editor-panel-heading">
+                  <div>
+                    <strong>教材结构</strong>
+                    <span>自动同步课程章节</span>
+                  </div>
+                  <button class="small-icon-button" type="button" aria-label="添加章节">
+                    <i data-lucide="plus"></i>
+                  </button>
+                </div>
+                <div class="outline-tree">
+                  <button class="outline-node chapter" type="button">
+                    <i data-lucide="chevron-down"></i>
+                    <span>第1章 机器人传感器基础</span>
+                  </button>
+                  <button class="outline-node section" type="button">
+                    <i data-lucide="file-text"></i>
+                    <span>1.1 传感器组成与分类</span>
+                  </button>
+                  <button class="outline-node section active" type="button">
+                    <i data-lucide="file-text"></i>
+                    <span>1.2 位置传感器与位移检测</span>
+                  </button>
+                  <button class="outline-node subsection" type="button">
+                    <i data-lucide="circle"></i>
+                    <span>编码器工作原理</span>
+                  </button>
+                  <button class="outline-node subsection" type="button">
+                    <i data-lucide="circle"></i>
+                    <span>信号输出与误差分析</span>
+                  </button>
+                  <button class="outline-node section" type="button">
+                    <i data-lucide="file-text"></i>
+                    <span>1.3 力觉、触觉与接近觉传感器</span>
+                  </button>
+                  <button class="outline-node chapter" type="button">
+                    <i data-lucide="chevron-right"></i>
+                    <span>第2章 机器视觉与应用</span>
+                  </button>
+                </div>
+                <button class="outline-add" type="button">
+                  <i data-lucide="list-plus"></i>
+                  添加章、节或任务点
+                </button>
+              </aside>
+
+              <main class="editor-canvas-scroll">
+                <article class="editor-page" id="editorPage">
+                  <div class="document-label">第1章 · 第2节</div>
+                  <h2 contenteditable="true">位置传感器与位移检测</h2>
+                  <p class="document-lead" contenteditable="true">
+                    位置传感器用于检测机器人关节、末端执行器或移动底盘的位移与角度，是实现闭环控制和轨迹规划的基础。
+                  </p>
+
+                  <section class="document-block selected" data-editor-block="text">
+                    <div class="block-grip"><i data-lucide="grip-vertical"></i></div>
+                    <h3 contenteditable="true">1. 位置传感器在机器人中的作用</h3>
+                    <p contenteditable="true">
+                      机器人控制器需要持续获得关节角度、移动距离和速度信息，才能完成位置控制、速度控制和轨迹跟踪。编码器、电位器、霍尔传感器和光栅尺是常见的位置检测器件。
+                    </p>
+                    <div class="sensor-chip-row">
+                      <span>增量式编码器</span>
+                      <span>绝对式编码器</span>
+                      <span>霍尔传感器</span>
+                      <span>光栅尺</span>
+                    </div>
+                  </section>
+
+                  <section class="document-block" data-editor-block="media">
+                    <div class="block-grip"><i data-lucide="grip-vertical"></i></div>
+                    <div class="block-heading-row">
+                      <h3 contenteditable="true">2. 编码器安装与信号输出</h3>
+                      <span class="block-type-badge">
+                        <i data-lucide="box"></i>
+                        3D组件
+                      </span>
+                    </div>
+                    <div class="sensor-3d-block">
+                      <div class="robot-joint">
+                        <span class="joint-ring"></span>
+                        <span class="joint-axis"></span>
+                        <span class="encoder-dot"></span>
+                      </div>
+                      <div class="signal-flow">
+                        <span>旋转位移</span>
+                        <i data-lucide="arrow-right"></i>
+                        <span>脉冲信号</span>
+                        <i data-lucide="arrow-right"></i>
+                        <span>位置计算</span>
+                      </div>
+                      <button type="button">
+                        <i data-lucide="rotate-3d"></i>
+                        360°查看
+                      </button>
+                    </div>
+                  </section>
+
+                  <section class="document-block" data-editor-block="compare">
+                    <div class="block-grip"><i data-lucide="grip-vertical"></i></div>
+                    <h3 contenteditable="true">3. 增量式与绝对式编码器对比</h3>
+                    <div class="editor-compare-grid">
+                      <div>
+                        <span class="compare-label">增量式编码器</span>
+                        <strong>A/B/Z 脉冲输出</strong>
+                        <p>通过脉冲计数计算相对位移，需要参考零点，适合连续旋转测量。</p>
+                      </div>
+                      <div>
+                        <span class="compare-label violet">绝对式编码器</span>
+                        <strong>唯一位置编码</strong>
+                        <p>上电后直接读取绝对位置，抗干扰和断电恢复能力更强。</p>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="document-block interactive-block" data-editor-block="quiz">
+                    <div class="block-grip"><i data-lucide="grip-vertical"></i></div>
+                    <div class="block-heading-row">
+                      <h3 contenteditable="true">4. 随堂判断：编码器信号辨析</h3>
+                      <span class="block-type-badge amber">
+                        <i data-lucide="circle-help"></i>
+                        交互题
+                      </span>
+                    </div>
+                    <p contenteditable="true">
+                      机器人关节断电重启后无需回零即可直接获得关节角度，优先选用哪类编码器？
+                    </p>
+                    <div class="quiz-options">
+                      <button type="button">A. 增量式编码器</button>
+                      <button class="correct" type="button">B. 绝对式编码器</button>
+                      <button type="button">C. 测速发电机</button>
+                    </div>
+                  </section>
+
+                  <section class="document-block ai-block" data-editor-block="ai">
+                    <div class="block-grip"><i data-lucide="grip-vertical"></i></div>
+                    <div class="ai-block-icon"><i data-lucide="sparkles"></i></div>
+                    <div>
+                      <strong>AI实践：为六轴机械臂选择关节位置传感器</strong>
+                      <p>根据精度、负载、工作环境和成本约束，提交传感器选型与信号处理方案。</p>
+                    </div>
+                    <button type="button">编辑AI提示词</button>
+                  </section>
+                </article>
+              </main>
+
+              <aside class="editor-inspector">
+                <div class="editor-panel-heading">
+                  <div>
+                    <strong>块属性</strong>
+                    <span id="selectedBlockName">正文内容</span>
+                  </div>
+                  <button class="small-icon-button" type="button" aria-label="更多">
+                    <i data-lucide="ellipsis"></i>
+                  </button>
+                </div>
+
+                <div class="inspector-section">
+                  <label>内容样式</label>
+                  <div class="style-choice-row">
+                    <button class="active" type="button">正文</button>
+                    <button type="button">提示</button>
+                    <button type="button">重点</button>
+                  </div>
+                </div>
+
+                <div class="inspector-section">
+                  <label>任务点关联</label>
+                  <button class="inspector-select" type="button">
+                    <span>位置反馈任务点</span>
+                    <i data-lucide="chevron-down"></i>
+                  </button>
+                </div>
+
+                <div class="inspector-section">
+                  <label>学习行为采集</label>
+                  <div class="toggle-row">
+                    <span>记录阅读时长</span>
+                    <span class="toggle active"></span>
+                  </div>
+                  <div class="toggle-row">
+                    <span>记录交互作答</span>
+                    <span class="toggle active"></span>
+                  </div>
+                  <div class="toggle-row">
+                    <span>同步课程任务</span>
+                    <span class="toggle active"></span>
+                  </div>
+                </div>
+
+                <div class="copilot-card">
+                  <div>
+                    <span class="ai-spark"><i data-lucide="sparkles"></i></span>
+                    <strong>AI编辑建议</strong>
+                  </div>
+                  <p>本节缺少“霍尔传感器与编码器应用差异”的对比，可自动生成一页交互内容。</p>
+                  <button class="text-button" id="insertAiBlock" type="button">
+                    插入到当前章节
+                    <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </aside>
+            </div>
+
+            <div class="editor-statusbar">
+              <span><i data-lucide="file-text"></i>第1章 / 1.2 位置传感器与位移检测</span>
+              <span><i data-lucide="type"></i>1,248 字</span>
+              <span><i data-lucide="save"></i>已自动保存</span>
+              <span><i data-lucide="monitor-smartphone"></i>电脑 / 平板 / 手机</span>
+            </div>
+          </section>
+        </section>
+
+        <section class="view" id="view-resources" data-view-panel="resources">
+          <div class="page-heading">
+            <div>
+              <h2>教学资源全景库</h2>
+              <p>课程资源、教材章节、传感器图谱和实训活动共用同一份内容源。</p>
+            </div>
+            <button class="primary-button" type="button">
+              <i data-lucide="plus"></i>
+              添加资源
+            </button>
+          </div>
+          <div class="resource-grid">
+            <button class="resource-card highlighted" data-go-view="textbook" type="button">
+              <span class="resource-card-icon blue"><i data-lucide="book-open-text"></i></span>
+              <strong>数字教材库</strong>
+              <p>12 个章节 · 46 个任务点</p>
+              <span class="resource-card-link">查看教材 <i data-lucide="arrow-right"></i></span>
+            </button>
+            <button class="resource-card" type="button">
+              <span class="resource-card-icon amber"><i data-lucide="network"></i></span>
+              <strong>传感器图谱</strong>
+              <p>86 个知识点 · 32 条传感链路</p>
+            </button>
+            <button class="resource-card" type="button">
+              <span class="resource-card-icon teal"><i data-lucide="presentation"></i></span>
+              <strong>实验资源库</strong>
+              <p>25 个实验 · 9 个虚拟仿真</p>
+            </button>
+            <button class="resource-card" type="button">
+              <span class="resource-card-icon violet"><i data-lucide="file-text"></i></span>
+              <strong>资料库</strong>
+              <p>48 个资料 · 1.6GB</p>
+            </button>
+            <button class="resource-card" type="button">
+              <span class="resource-card-icon coral"><i data-lucide="brain-circuit"></i></span>
+              <strong>AI实践库</strong>
+              <p>9 个传感方案 · 累计发布 12 次</p>
+            </button>
+            <button class="resource-card" type="button">
+              <span class="resource-card-icon green"><i data-lucide="circle-help"></i></span>
+              <strong>智能题库</strong>
+              <p>320 道题 · 86 道传感同步题</p>
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="view-tasks" data-view-panel="tasks">
+          <div class="page-heading">
+            <div>
+              <h2>教学任务</h2>
+              <p>教材任务与课程活动在同一任务引擎中运行。</p>
+            </div>
+            <button class="primary-button" id="openTaskDrawerFromTasks" type="button">
+              <i data-lucide="plus"></i>
+              新建任务
+            </button>
+          </div>
+          <section class="panel task-table-panel">
+            <div class="task-table-toolbar">
+              <div class="filter-tabs">
+                <button class="active" type="button">全部</button>
+                <button type="button">课前</button>
+                <button type="button">课中</button>
+                <button type="button">课后</button>
+              </div>
+              <button class="secondary-button compact" type="button">
+                <i data-lucide="filter"></i>
+                筛选
+              </button>
+            </div>
+            <div class="task-table" id="taskTable"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-textbook" data-view-panel="textbook">
+          <div class="page-heading">
+            <div>
+              <h2>数字教材中心</h2>
+              <p>教材建设、内容编辑、教学引用和课程任务映射在这里统一管理。</p>
+            </div>
+            <div class="heading-actions">
+              <button class="secondary-button" id="openTaskDrawer" type="button">
+                <i data-lucide="list-plus"></i>
+                从教材生成任务
+              </button>
+              <button class="primary-button" id="openCourseConversion" type="button">
+                <i data-lucide="wand-sparkles"></i>
+                课材转化 AI
+              </button>
+              <button class="secondary-button" id="openTextbookEditor" type="button">
+                <i data-lucide="pen-line"></i>
+                进入教材编辑台
+              </button>
+              <button class="secondary-button" type="button">
+                <i data-lucide="file-plus-2"></i>
+                新建数字教材
+              </button>
+            </div>
+          </div>
+
+          <div class="textbook-center-grid" id="textbookLibraryView">
+            <section class="panel textbook-hero">
+              <div class="textbook-hero-cover">
+                <span>数字教材</span>
+                <strong>机器人传感器及应用</strong>
+                <small>第2版 · 已出版</small>
+              </div>
+              <div class="textbook-hero-copy">
+                <span class="publish-badge">课程在用</span>
+                <h3>机器人传感器及应用</h3>
+                <p>主编：智能制造课程团队</p>
+                <div class="textbook-stats">
+                  <span><strong>12</strong>章节</span>
+                  <span><strong>46</strong>任务点</span>
+                  <span><strong>126</strong>学习人数</span>
+                </div>
+                <div class="textbook-hero-actions">
+                  <button class="secondary-button" id="openTextbookPreviewFromCenter" type="button">
+                    <i data-lucide="book-open"></i>
+                    打开教材样例
+                  </button>
+                  <button class="secondary-button" id="openTextbookToCourse" type="button">
+                    <i data-lucide="refresh-cw"></i>
+                    教材一键生成课程
+                  </button>
+                  <button class="primary-button" id="openClassroomMode" type="button">
+                    <i data-lucide="presentation"></i>
+                    用教材上课
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel teaching-package-panel">
+              <div class="panel-heading">
+                <div>
+                  <h3>优秀示范教学包</h3>
+                  <p>精选可直接用于机器人传感器课堂的教材资源与教学活动。</p>
+                </div>
+                <button class="text-button" type="button">
+                  查看全部资源
+                  <i data-lucide="arrow-right"></i>
+                </button>
+              </div>
+
+              <div class="teaching-package-grid">
+                <button class="teaching-package-card" data-teaching-package="position" type="button">
+                  <span class="package-cover blue"><i data-lucide="scan-line"></i></span>
+                  <span class="package-copy">
+                    <em>原理演示包</em>
+                    <strong>位置传感器与编码器波形</strong>
+                    <small>原理动画 · 波形对照 · 课堂测验</small>
+                  </span>
+                  <span class="package-meta">18 个资源 · 4 个任务点</span>
+                </button>
+
+                <button class="teaching-package-card" data-teaching-package="encoder" type="button">
+                  <span class="package-cover teal"><i data-lucide="circuit-board"></i></span>
+                  <span class="package-copy">
+                    <em>实验实训包</em>
+                    <strong>编码器安装与接线实训</strong>
+                    <small>接线步骤 · 信号测量 · 故障排查</small>
+                  </span>
+                  <span class="package-meta">12 个步骤 · 3 个实验任务</span>
+                </button>
+
+                <button class="teaching-package-card" data-teaching-package="force" type="button">
+                  <span class="package-cover violet"><i data-lucide="hand-metal"></i></span>
+                  <span class="package-copy">
+                    <em>工程案例包</em>
+                    <strong>协作机器人柔顺抓取</strong>
+                    <small>力觉反馈 · 抓取策略 · 安全控制</small>
+                  </span>
+                  <span class="package-meta">6 个案例 · 2 个AI实践</span>
+                </button>
+
+                <button class="teaching-package-card" data-teaching-package="vision" type="button">
+                  <span class="package-cover amber"><i data-lucide="scan-eye"></i></span>
+                  <span class="package-copy">
+                    <em>行业应用包</em>
+                    <strong>机器视觉引导抓取</strong>
+                    <small>相机标定 · 坐标转换 · 视觉伺服</small>
+                  </span>
+                  <span class="package-meta">9 个课件 · 5 个互动任务</span>
+                </button>
+                </div>
+
+              <div class="package-recommendation">
+                <span><i data-lucide="sparkles"></i>推荐组合</span>
+                <button type="button">位置传感器原理包 + 编码器实训包</button>
+                <button type="button">力觉抓取案例包 + 视觉引导应用包</button>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view placeholder-view" id="view-activities" data-view-panel="activities">
+          <div class="placeholder-icon"><i data-lucide="graduation-cap"></i></div>
+          <h2>教学活动</h2>
+          <p>传感器实验、接线演示、投票和AI排查与教材任务联动。</p>
+        </section>
+        <section class="view placeholder-view" id="view-ai" data-view-panel="ai">
+          <div class="placeholder-icon"><i data-lucide="brain-circuit"></i></div>
+          <h2>AI助教</h2>
+          <p>围绕传感器教材章节提供答疑、选型推荐和故障排查。</p>
+        </section>
+        <section class="view placeholder-view" id="view-analytics" data-view-panel="analytics">
+          <div class="placeholder-icon"><i data-lucide="chart-no-axes-combined"></i></div>
+          <h2>学情统计</h2>
+          <p>教材阅读、实验任务和课堂互动形成完整学情画像。</p>
+        </section>
+        <section class="view placeholder-view" id="view-settings" data-view-panel="settings">
+          <div class="placeholder-icon"><i data-lucide="settings"></i></div>
+          <h2>课程管理</h2>
+          <p>管理教材引用、实验班级和任务发布范围。</p>
+        </section>
+      </main>
+    </div>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+    <aside class="drawer" id="taskDrawer" aria-labelledby="drawerTitle" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-step">课材一体化任务</span>
+          <h2 id="drawerTitle">从教材章节生成教学任务</h2>
+        </div>
+        <button class="icon-button" id="closeTaskDrawer" type="button" aria-label="关闭">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="drawer-section">
+        <label>教材章节</label>
+        <button class="select-box" type="button">
+          <span>
+            <small>当前章节</small>
+            <strong id="drawerChapterTitle">1.2 位置传感器与位移检测</strong>
+          </span>
+          <i data-lucide="chevron-down"></i>
+        </button>
+      </div>
+
+      <div class="drawer-section">
+        <label>任务环节</label>
+        <div class="choice-grid" id="taskTypeChoices">
+          <label class="choice-chip active">
+            <input type="checkbox" value="pre" checked />
+            <span><i data-lucide="sunrise"></i>课前预习</span>
+          </label>
+          <label class="choice-chip active">
+            <input type="checkbox" value="in" checked />
+            <span><i data-lucide="presentation"></i>课中互动</span>
+          </label>
+          <label class="choice-chip active">
+            <input type="checkbox" value="post" checked />
+            <span><i data-lucide="book-check"></i>课后巩固</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <label>任务点类型</label>
+        <div class="task-template-list">
+          <label>
+            <input type="checkbox" checked />
+            <span>
+              <strong>教材精读</strong>
+              <small>指定章节与页码范围</small>
+            </span>
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            <span>
+              <strong>互动测验</strong>
+              <small>从章节题库自动匹配 5 道题</small>
+            </span>
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            <span>
+              <strong>AI实践</strong>
+              <small>围绕知识点生成情境实践</small>
+            </span>
+          </label>
+          <label>
+            <input type="checkbox" />
+            <span>
+              <strong>讨论任务</strong>
+              <small>引用传感器实训案例发起讨论</small>
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <div class="drawer-note">
+        <i data-lucide="route"></i>
+        <p>生成后自动插入课程任务引擎，并保留教材章节与知识点引用关系。</p>
+      </div>
+
+      <div class="drawer-actions">
+        <button class="secondary-button" id="cancelTaskDrawer" type="button">取消</button>
+        <button class="primary-button" id="confirmGenerateTasks" type="button">
+          <i data-lucide="sparkles"></i>
+          生成并插入课程
+        </button>
+      </div>
+    </aside>
+
+    <div class="drawer-backdrop" id="conversionBackdrop" hidden></div>
+    <aside
+      class="drawer conversion-drawer"
+      id="conversionDrawer"
+      aria-labelledby="conversionTitle"
+      aria-hidden="true"
+    >
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-step" id="conversionStepLabel">课程转教材</span>
+          <h2 id="conversionTitle">一键生成数字教材草稿</h2>
+        </div>
+        <button class="icon-button" id="closeConversionDrawer" type="button" aria-label="关闭">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="drawer-section conversion-direction-section">
+        <label>转化方向</label>
+        <div class="conversion-direction">
+          <button class="active" data-conversion-direction="toTextbook" type="button">
+            <i data-lucide="book-plus"></i>
+            课程 → 数字教材
+          </button>
+          <button data-conversion-direction="toCourse" type="button">
+            <i data-lucide="graduation-cap"></i>
+            数字教材 → 课程
+          </button>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <label id="conversionSourceLabel">选择课程</label>
+        <button class="select-box" type="button">
+          <span>
+            <small id="conversionSourceCaption">课程来源</small>
+            <strong id="conversionSourceValue">机器人传感器及应用课程</strong>
+          </span>
+          <i data-lucide="chevron-down"></i>
+        </button>
+      </div>
+
+      <div class="drawer-section">
+        <label id="conversionContentLabel">随课程一起生成</label>
+        <div class="conversion-source-grid" id="conversionSourceGrid"></div>
+      </div>
+
+      <div class="drawer-section">
+        <label id="conversionPreviewLabel">生成后的教材结构</label>
+        <div class="conversion-preview">
+          <div class="conversion-preview-head">
+            <span class="cover-mini" id="conversionPreviewIcon"><i data-lucide="book-open-text"></i></span>
+            <div>
+              <strong id="conversionPreviewTitle">机器人传感器及应用</strong>
+              <small id="conversionPreviewMeta">预计 4 章 · 18 节 · 46 个任务点</small>
+            </div>
+          </div>
+          <ol id="conversionPreviewList"></ol>
+        </div>
+      </div>
+
+      <div class="drawer-note">
+        <i data-lucide="link-2"></i>
+        <p id="conversionNoteText">课程章节、资源和题目会保留原始引用关系，转化后可在编辑台中继续调整版式与内容。</p>
+      </div>
+
+      <div class="drawer-actions">
+        <button class="secondary-button" id="cancelConversionDrawer" type="button">取消</button>
+        <button class="primary-button" id="confirmCourseConversion" type="button">
+          <i data-lucide="sparkles"></i>
+          <span id="conversionConfirmText">一键生成数字教材</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop" id="textbookBackdrop" hidden></div>
+    <section class="textbook-modal" id="textbookModal" aria-hidden="true" aria-labelledby="readerTitle">
+      <div class="reader-toolbar">
+        <div>
+          <button class="icon-button" id="closeTextbookModal" type="button" aria-label="关闭">
+            <i data-lucide="arrow-left"></i>
+          </button>
+          <span>数字教材阅读样例</span>
+        </div>
+        <div class="reader-tools">
+          <button class="icon-button" type="button" aria-label="搜索"><i data-lucide="search"></i></button>
+          <button class="icon-button" type="button" aria-label="笔记"><i data-lucide="notebook-pen"></i></button>
+          <button class="icon-button" type="button" aria-label="更多"><i data-lucide="ellipsis"></i></button>
+        </div>
+      </div>
+      <div class="reader-body">
+        <aside class="reader-toc">
+          <strong>目录</strong>
+          <button type="button">1.1 机器人传感器基础</button>
+          <button class="active" type="button">1.2 位置传感器与位移检测</button>
+          <button type="button">1.3 力觉、触觉与接近觉传感器</button>
+        </aside>
+        <article class="reader-page">
+          <span class="reader-chapter">第一章 / 第二节</span>
+          <h2 id="readerTitle">位置传感器与位移检测</h2>
+          <p>
+            机器人关节的精确控制离不开位置反馈。编码器、电位器、霍尔传感器和光栅尺通过不同方式测量角度、位移和转速，为控制器提供实时反馈信号。
+          </p>
+          <div class="knowledge-graph">
+            <div class="graph-node main">机器人位置控制</div>
+            <i data-lucide="arrow-down"></i>
+            <div class="graph-row">
+              <div class="graph-node">编码器</div>
+              <div class="graph-node">霍尔传感器</div>
+              <div class="graph-node">检测电路</div>
+            </div>
+            <i data-lucide="arrow-down"></i>
+            <div class="graph-node accent">位置反馈任务点</div>
+          </div>
+          <h3>传感器知识点与任务的关系</h3>
+          <p>
+            教师从教材中选择位置传感器章节后，平台提取编码器、霍尔传感器和信号处理知识点，并推荐波形判断、接线分析和选型设计任务。
+          </p>
+          <button class="inline-task" type="button">
+            <i data-lucide="play-circle"></i>
+            打开本节互动任务
+          </button>
+        </article>
+        <aside class="reader-notes">
+          <strong>本节学习</strong>
+          <div class="reader-stat"><span>学习进度</span><strong>83%</strong></div>
+          <div class="reader-stat"><span>任务完成</span><strong>76%</strong></div>
+          <div class="reader-stat"><span>讨论参与</span><strong>68%</strong></div>
+          <button class="primary-button compact" type="button">
+            <i data-lucide="message-square-text"></i>
+            AI排查答疑
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <div class="modal-backdrop" id="classroomBackdrop" hidden></div>
+    <section
+      class="classroom-modal"
+      id="classroomModal"
+      aria-hidden="true"
+      aria-labelledby="classroomTitle"
+    >
+      <header class="classroom-header">
+        <div class="classroom-title">
+          <span class="classroom-brand"><i data-lucide="presentation"></i></span>
+          <div>
+            <h2 id="classroomTitle">机器人传感器及应用 · 云课堂</h2>
+            <p>
+              <span class="classroom-live-dot"></span>
+              <span id="classroomStatus">课堂未开始</span>
+              · 2026级机器人传感器实验班
+            </p>
+          </div>
+        </div>
+        <div class="classroom-header-actions">
+          <div class="class-code">
+            <span>课堂码</span>
+            <strong>R6S8</strong>
+          </div>
+          <button class="secondary-button compact" id="startClassButton" type="button">
+            <i data-lucide="radio-tower"></i>
+            开始上课
+          </button>
+          <button class="icon-button" id="closeClassroomModal" type="button" aria-label="关闭">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+      </header>
+
+      <div class="classroom-body">
+        <main class="classroom-stage">
+          <div class="classroom-stage-toolbar">
+            <span><i data-lucide="book-open-text"></i>教材 1.2 位置传感器与位移检测</span>
+            <div>
+              <button class="classroom-tool active" type="button"><i data-lucide="monitor-up"></i>教材投屏</button>
+              <button class="classroom-tool" type="button"><i data-lucide="pen-tool"></i>批注</button>
+              <button class="classroom-tool" type="button"><i data-lucide="timer"></i>计时</button>
+            </div>
+          </div>
+          <article class="classroom-slide">
+            <span class="slide-section">第1章 · 第2节</span>
+            <h3>位置传感器与位移检测</h3>
+            <p>
+              机器人控制器通过编码器、霍尔传感器和光栅尺获取位置、位移与速度信息，形成闭环控制。
+            </p>
+            <div class="classroom-sensor-diagram">
+              <div class="class-diagram-node">旋转位移</div>
+              <i data-lucide="arrow-right"></i>
+              <div class="class-diagram-node accent">编码器脉冲</div>
+              <i data-lucide="arrow-right"></i>
+              <div class="class-diagram-node">位置计算</div>
+              <i data-lucide="arrow-right"></i>
+              <div class="class-diagram-node success">关节控制</div>
+            </div>
+            <div class="classroom-question-card">
+              <span><i data-lucide="circle-help"></i>课堂即时题</span>
+              <strong>机器人断电重启后无需回零即可获取位置，应采用哪类编码器？</strong>
+              <div>
+                <button type="button">A 增量式</button>
+                <button type="button">B 绝对式</button>
+                <button type="button">C 测速机</button>
+              </div>
+            </div>
+          </article>
+          <div class="classroom-attendance">
+            <span><i data-lucide="users"></i>在线 118 / 126</span>
+            <div class="student-avatars">
+              <span>李</span><span>张</span><span>王</span><span>赵</span><span>+114</span>
+            </div>
+          </div>
+        </main>
+
+        <aside class="classroom-control">
+          <div class="classroom-control-heading">
+            <div>
+              <strong>课堂活动</strong>
+              <span>点击即可向学生端发布</span>
+            </div>
+            <span class="cloud-class-badge">云课堂</span>
+          </div>
+          <div class="classroom-activity-grid">
+            <button data-classroom-action="signin" type="button"><i data-lucide="map-pin-check"></i>签到</button>
+            <button data-classroom-action="vote" type="button"><i data-lucide="chart-column"></i>投票</button>
+            <button data-classroom-action="pick" type="button"><i data-lucide="users-round"></i>随机选人</button>
+            <button data-classroom-action="brainstorm" type="button"><i data-lucide="lightbulb"></i>头脑风暴</button>
+            <button data-classroom-action="quiz" type="button"><i data-lucide="list-checks"></i>随堂测验</button>
+            <button data-classroom-action="discuss" type="button"><i data-lucide="messages-square"></i>讨论</button>
+          </div>
+          <div class="classroom-live-card">
+            <div class="classroom-live-head">
+              <span><i data-lucide="activity"></i>当前活动</span>
+              <em id="classroomActivityStatus">等待发起</em>
+            </div>
+            <strong id="classroomActivityTitle">教材即时问答</strong>
+            <p id="classroomActivityText">选择活动后，学生端将自动进入对应作答页面。</p>
+            <div class="classroom-result-bars" id="classroomResultBars">
+              <span style="height: 34%"></span>
+              <span style="height: 72%"></span>
+              <span style="height: 48%"></span>
+              <span style="height: 61%"></span>
+            </div>
+          </div>
+          <button class="classroom-ai-action" id="classroomAiAction" type="button">
+            <span><i data-lucide="sparkles"></i></span>
+            <div>
+              <strong>AI课堂助教</strong>
+              <p>根据作答结果生成讲解要点</p>
+            </div>
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </aside>
+      </div>
+
+      <footer class="classroom-footer">
+        <span><i data-lucide="link-2"></i>学生端已同步至教材第 16 页</span>
+        <span><i data-lucide="smartphone"></i>支持手机、平板和电脑进入课堂</span>
+        <button class="secondary-button compact" type="button">
+          <i data-lucide="qr-code"></i>
+          展示课堂二维码
+        </button>
+      </footer>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast-icon"><i data-lucide="circle-check"></i></span>
+      <div>
+        <strong id="toastTitle">任务已生成</strong>
+        <p id="toastMessage">3 个教学任务已插入课程任务引擎。</p>
+      </div>
+    </div>
+
+    <script src="./assets/lucide.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
